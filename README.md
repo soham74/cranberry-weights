@@ -1,0 +1,1 @@
+Weights for the cranberry grading app.
